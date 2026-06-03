@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico.ico" type="image/x-icon">
+    <title>Mi Pagina Web</title>
+
+      <style>
+                body {
+            font-family: "Lucida Console", "Courier New", monospace;
+            background: linear-gradient(to right, rgb(189, 189, 255), rgb(255, 233, 236));
+            padding: 0;
+            margin: 0;
+        }
+
+        .container{
+            display: flex;
+            justify-content: center;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        li {
+            float: left;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover:not(.active) {
+            background-color: #111;
+        }
+
+        .active {
+            background-color: #92a4ff;
+        }
+
+        h1 {
+            background-color: black;
+            padding: 10px;
+            margin: 0;
+            color: #92a4ff;
+        }
+
+        table {
+            border-collapse: collapse;
+            border: 2px solid rgb(200, 200, 200);
+            letter-spacing: 1px;
+            font-size: 1.5rem;
+            background-color: #FFF;
+        }
+
+        td {
+            border: 1px solid rgb(190, 190, 190);
+            padding: 10px 20px;
+        }
+
+        th {
+            border: 1px solid rgb(190, 190, 190);
+            padding: 10px 20px;
+            background-color: rgb(162, 162, 162);
+        }
+
+        .footer {
+            background-color: #333;
+            color: #FFF;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>Juan José Muñoz</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a class="active" href="habilidades.html">Habilidades</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h2 style="margin: 15px;">Competencias y Habilidades</h2>
+
+    <div class="container">
+    <table>
+        <colgroup>
+            <col style="background-color: rgb(207, 207, 207);">
+            <col>
+            <col>
+        </colgroup>
+
+```
+    <tr>
+        <th></th>
+        <th>Competencia</th>
+        <th>Experiencia / Conocimientos</th>
+    </tr>
+
+    <tr>
+        <td>Desarrollo Web</td>
+        <td>Frontend y Backend</td>
+        <td>HTML, CSS, JavaScript, React y Node.js</td>
+    </tr>
+
+    <tr>
+        <td>Idiomas</td>
+        <td>Comunicación Multilingüe</td>
+        <td>Español (nativo), Inglés (B2) y Francés (B2)</td>
+    </tr>
+
+    <tr>
+        <td>Marketing</td>
+        <td>Mercadeo Estratégico</td>
+        <td>Profesional en Mercadeo de la Universidad Santiago de Cali</td>
+    </tr>
+
+    <tr>
+        <td>Atención al Cliente</td>
+        <td>Servicio Bilingüe</td>
+        <td>Más de 2 años de experiencia como agente bilingüe de call center</td>
+    </tr>
+
+    <tr>
+        <td>Habilidades Profesionales</td>
+        <td>Competencias Blandas</td>
+        <td>Comunicación efectiva, trabajo en equipo, liderazgo, resolución de problemas y adaptabilidad</td>
+    </tr>
+</table>
+```
+
+</div>
+
+
+
+
+    <footer class="footer">
+        <p>Derechos reservados &copy; 2026</p>
+    </footer>
+
+</body>
+
+</html>

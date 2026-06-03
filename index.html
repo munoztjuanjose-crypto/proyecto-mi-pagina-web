@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="favicon.ico.ico" type="image/x-icon">
+    <title>Mi Pagina Web</title>
+
+    <style>
+        body {
+            font-family: "Lucida Console", "Courier New", monospace;
+            background: linear-gradient(to right, rgb(189, 189, 255), rgb(255, 233, 236));
+            padding: 0;
+            margin: 0;
+        }
+
+        header {
+            text-align: center;
+        }
+
+        ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+            background-color: #333;
+        }
+
+        li {
+            float: left;
+        }
+
+        li a {
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+        }
+
+        li a:hover:not(.active) {
+            background-color: #111;
+        }
+
+        .active {
+            background-color: #92a4ff;
+        }
+
+        h1 {
+            background-color: black;
+            padding: 10px;
+            margin: 0;
+            color: #92a4ff;
+        }
+
+        h2 {
+            font-size: 24px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 20px;
+        }
+
+        .image {
+            float: right;
+            margin: 0 0 20px 20px;
+            max-width: 25%;
+            height: auto;
+        }
+
+        .image2 {
+            float: left;
+            margin: 0 20px 20px 0;
+            max-width: 25%;
+            height: auto;
+        }
+
+        .article {
+            float: left;
+            width: 70%;
+            background-color: #FFF;
+            padding: 10px;
+            margin: 10px;
+            border: 1px solid #CCC;
+        }
+
+        .footer {
+            background-color: #333;
+            color: #FFF;
+            padding: 10px;
+            text-align: center;
+            clear: both;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header>
+        <h1>Juan José Muñoz</h1>
+        <nav>
+            <ul>
+                <li><a class="active" href="index.html">Inicio</a></li>
+                <li><a href="habilidades.html">Habilidades</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h2 style="margin: 15px;">Muñoz proximo programador FullStack</h2>
+    <hr>
+
+    <article class="container">
+        <h3>Biografia</h3>
+        <img class="image" src="" alt="">
+        <p>Hola, soy un desarrollador web Full Stack en formación, <b>profesional en Mercadeo</b> y apasionado por la
+            tecnología. Mi experiencia profesional abarca atención al cliente bilingüe, enseñanza de idiomas y diversos
+            roles de servicio, lo que me ha permitido desarrollar una sólida capacidad de comunicación, trabajo en
+            equipo y resolución de problemas.
+
+            Domino inglés y francés a <b>nivel B2</b> y actualmente enfoco mis esfuerzos en el desarrollo de aplicaciones y
+            sitios web modernos. Mi objetivo es combinar la tecnología, el marketing y la experiencia del usuario para
+            crear soluciones digitales funcionales, atractivas y orientadas a resultados. </p>
+        <img class="image2" src="" alt="">
+        <p>Mi proyección profesional está orientada al crecimiento continuo dentro del sector tecnológico, participando
+            en proyectos que me permitan desarrollar soluciones innovadoras y generar un impacto positivo en las
+            organizaciones y las personas. Me encuentro comprometido con el aprendizaje constante de nuevas tecnologías,
+            metodologías y buenas prácticas de desarrollo, con el objetivo de fortalecer mis habilidades como
+            desarrollador <b>Full Stack.</b></p>
+        <p>A largo plazo, aspiro a formar parte de equipos <em>multidisciplinarios</em> donde pueda aportar no solo conocimientos
+            técnicos, sino también mi experiencia en mercadeo, comunicación e idiomas. Considero que la combinación de
+            estas competencias me permite comprender mejor las necesidades de los usuarios y contribuir a la creación de
+            productos digitales funcionales, accesibles y orientados a resultados.</p>
+    </article>
+
+    <footer class="footer">
+        <p>Derechos reservados &copy; 2026</p>
+    </footer>
+
+</body>
+
+</html>
